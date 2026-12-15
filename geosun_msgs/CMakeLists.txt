@@ -33,6 +33,7 @@ rosidl_generate_interfaces(${PROJECT_NAME}
   "msg/ImuPoint.msg"
   "msg/Int8Value.msg"
   "msg/Float64Value.msg"
+  "msg/Point3Value.msg"
   "msg/BoolValue.msg"
   "msg/BrakeFrontBackPressure.msg"
   "msg/BrakeFrontBackValveElec.msg"
