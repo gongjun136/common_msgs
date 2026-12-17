@@ -2,7 +2,7 @@
 <?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
 <package format="3">
   <name>cgi430_interfaces</name>
-  <version>0.1.0</version>
+  <version>0.2.0</version>
   <description>Strongly typed ROS 2 interfaces for the CHCNAV CGI-430 CAN 2.0 protocol.</description>
   <maintainer email="gongjun136@gmail.com">SANY localization maintainers</maintainer>
   <license>Apache-2.0</license>

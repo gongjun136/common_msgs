@@ -27,6 +27,7 @@ rosidl_generate_interfaces(${PROJECT_NAME}
   "msg/Longitude.msg"
   "msg/Latitude.msg"
   "msg/DriverStatus.msg"
+  "msg/NavigationEpoch.msg"
   DEPENDENCIES std_msgs
 )
 
